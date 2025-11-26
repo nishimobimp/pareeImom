@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | PAREE IMOM SINDAM SANG</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="contact-info">
+          <span><i class="fas fa-phone"></i> +91 1234567890</span>
+          <span><i class="fas fa-envelope"></i> info@pareeimom.edu</span>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img src="image/logobg.png" alt="PAREE IMOM SINDAM SANG Logo" />
+          <div>
+            <h1>PAREE IMOM SINDAM SANG</h1>
+            <p>LANGJING, Govt. Recognised High School (ESTD-1981)</p>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#why-us">Why Us</a></li>
+            <li><a href="index.html#leadership">Leadership</a></li>
+            <li><a href="index.html#faculties">Faculties</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Gallery Header -->
+    <section class="gallery-header">
+      <div class="container">
+        <h1>Our Gallery</h1>
+        <p>Capturing memorable moments at PAREE IMOM SINDAM SANG</p>
+      </div>
+    </section>
+
+    <!-- Gallery Content -->
+    <main class="container">
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="campus">Campus</button>
+        <button class="filter-btn" data-filter="students">Students</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+      </div>
+
+      <div class="gallery-container">
+        <!-- Gallery Item 1 -->
+        <div class="gallery-item" data-category="events">
+          <img
+            src="image/Gallery/1.png"
+            alt="Annual Day Celebration 2023 at PAREE IMOM SINDAM SANG"
+          />
+          <div class="gallery-caption">
+            <h3>Annual Day 2023</h3>
+            <p>Our spectacular annual cultural event</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="gallery-item" data-category="campus">
+          <img
+            src="image/Gallery/2.png"
+            alt="School Campus View of PAREE IMOM SINDAM SANG"
+          />
+          <div class="gallery-caption">
+            <h3>School Campus</h3>
+            <p>Beautiful view of our school premises</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="gallery-item" data-category="students">
+          <img
+            src="image/Gallery/3.png"
+            alt="Students participating in Science Fair"
+          />
+          <div class="gallery-caption">
+            <h3>Science Exhibition</h3>
+            <p>Students showcasing innovative projects</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="gallery-item" data-category="sports">
+          <img
+            src="image/Gallery/4.png"
+            alt="Sports Day at PAREE IMOM SINDAM SANG"
+          />
+          <div class="gallery-caption">
+            <h3>Sports Day</h3>
+            <p>Annual sports competition</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="gallery-item" data-category="events">
+          <img src="image/Gallery/5.png" alt="Independence Day Celebration" />
+          <div class="gallery-caption">
+            <h3>Independence Day</h3>
+            <p>Flag hoisting ceremony</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="gallery-item" data-category="campus">
+          <img
+            src="image/Gallery/6.png"
+            alt="Classroom at PAREE IMOM SINDAM SANG"
+          />
+          <div class="gallery-caption">
+            <h3>Classroom</h3>
+            <p>Students engaged in learning</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 7 -->
+        <div class="gallery-item" data-category="students">
+          <img src="image/Gallery/7.png" alt="Cultural Program Performance" />
+          <div class="gallery-caption">
+            <h3>Cultural Program</h3>
+            <p>Students performing traditional dance</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 8 -->
+        <div class="gallery-item" data-category="sports">
+          <img
+            src="image/Gallery/8.png"
+            alt="Football Match at School Ground"
+          />
+          <div class="gallery-caption">
+            <h3>Football Match</h3>
+            <p>Inter-house football competition</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Fullscreen Image Modal with Navigation -->
+    <div id="imageModal" class="modal">
+      <span class="close">&times;</span>
+      <button id="prevBtn" class="nav-btn" aria-label="Previous image">
+        &#10094;
+      </button>
+      <button id="nextBtn" class="nav-btn" aria-label="Next image">
+        &#10095;
+      </button>
+      <div class="modal-container">
+        <img
+          class="modal-content"
+          id="modalImage"
+          alt="Enlarged gallery image"
+        />
+        <div id="caption" class="caption"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <div class="footer-logo-title">
+              <img src="image/logobg.png" class="footer-logo" />
+              <h3>Paree Imom Sindam Sang</h3>
+            </div>
+            <p>
+              Paree Imom Sindam Sang has been providing quality education since
+              1981. Our mission is to develop future leaders through academic
+              excellence and character building.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#why-us">Why Choose Us</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 PAREE IMOM SINDAM SANG. All Rights Reserved.</p>
+          <div class="footer-links">
+            <p>Developed by<a href="https://www.mobimp.com/">MOBIMP</a></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
